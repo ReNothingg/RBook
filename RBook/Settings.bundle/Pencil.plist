@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PreferenceSpecifiers</key>
+	<array>
+		<dict>
+			<key>FooterText</key>
+			<string>Touch a page with Apple Pencil to start drawing right away — the tool palette appears like in Notes. Fingers keep scrolling and turning pages.</string>
+			<key>Title</key>
+			<string>Drawing</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>pencilDrawsImmediately</string>
+			<key>Title</key>
+			<string>Draw Immediately</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>pencilOnlyDrawing</string>
+			<key>Title</key>
+			<string>Only Apple Pencil Draws</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>FooterText</key>
+			<string>In books with flowing text, drag over the text with Apple Pencil to highlight it instead of drawing.</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<false/>
+			<key>Key</key>
+			<string>pencilHighlightsText</string>
+			<key>Title</key>
+			<string>Highlight Text with Apple Pencil</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<string>yellow</string>
+			<key>Key</key>
+			<string>pencilHighlightColor</string>
+			<key>Title</key>
+			<string>Highlight Color</string>
+			<key>Titles</key>
+			<array>
+				<string>💛  Yellow</string>
+				<string>💚  Green</string>
+				<string>💙  Blue</string>
+				<string>🩷  Pink</string>
+				<string>💜  Purple</string>
+				<string>🧡  Orange</string>
+			</array>
+			<key>Type</key>
+			<string>PSRadioGroupSpecifier</string>
+			<key>Values</key>
+			<array>
+				<string>yellow</string>
+				<string>green</string>
+				<string>blue</string>
+				<string>pink</string>
+				<string>purple</string>
+				<string>orange</string>
+			</array>
+		</dict>
+		<dict>
+			<key>FooterText</key>
+			<string>Double-tap and squeeze work the way you set them in Settings › Apple Pencil, just like in Notes. Barrel roll and hover previews work automatically on supported iPads.</string>
+			<key>Title</key>
+			<string>Gestures</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>pencilHoverPreview</string>
+			<key>Title</key>
+			<string>Hover Preview</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+	</array>
+	<key>StringsTable</key>
+	<string>Pencil</string>
+</dict>
+</plist>

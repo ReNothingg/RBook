@@ -1,0 +1,84 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "comment" : "Bundle display name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "RBook"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RBook"
+          }
+        }
+      }
+    },
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "RBook"
+          }
+        }
+      }
+    },
+    "Comic Book RAR" : {
+
+    },
+    "Comic Book ZIP" : {
+
+    },
+    "DjVu Document" : {
+
+    },
+    "FictionBook 2" : {
+
+    },
+    "Kindle KF8 eBook" : {
+
+    },
+    "Markdown Document" : {
+
+    },
+    "Mobipocket eBook" : {
+
+    },
+    "NSFaceIDUsageDescription" : {
+      "comment" : "Privacy - Face ID Usage Description",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "RBook uses Face ID to protect parental control settings."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "RBook использует Face ID для защиты родительского контроля и выхода из детского режима."
+          }
+        }
+      }
+    },
+    "OpenDocument Text" : {
+
+    },
+    "Word Document" : {
+
+    },
+    "Word Open XML Document" : {
+
+    }
+  },
+  "version" : "1.0"
+}

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PreferenceSpecifiers</key>
+	<array>
+		<dict>
+			<key>FooterText</key>
+			<string>Choose the voice in the Read Aloud player while reading. More voices: Settings › Accessibility › Read &amp; Speak › Voices.</string>
+			<key>Title</key>
+			<string>Voice</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<real>1.0</real>
+			<key>Key</key>
+			<string>ttsRate</string>
+			<key>Title</key>
+			<string>Speech Rate</string>
+			<key>Titles</key>
+			<array>
+				<string>Very Slow</string>
+				<string>Slow</string>
+				<string>Normal</string>
+				<string>Fast</string>
+				<string>Faster</string>
+				<string>Very Fast</string>
+			</array>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Values</key>
+			<array>
+				<real>0.5</real>
+				<real>0.75</real>
+				<real>1.0</real>
+				<real>1.25</real>
+				<real>1.5</real>
+				<real>2.0</real>
+			</array>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<integer>0</integer>
+			<key>Key</key>
+			<string>ttsTimerMinutes</string>
+			<key>Title</key>
+			<string>Sleep Timer</string>
+			<key>Titles</key>
+			<array>
+				<string>Off</string>
+				<string>5 min</string>
+				<string>10 min</string>
+				<string>15 min</string>
+				<string>30 min</string>
+				<string>45 min</string>
+				<string>1 hour</string>
+				<string>1.5 hours</string>
+				<string>2 hours</string>
+			</array>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Values</key>
+			<array>
+				<integer>0</integer>
+				<integer>5</integer>
+				<integer>10</integer>
+				<integer>15</integer>
+				<integer>30</integer>
+				<integer>45</integer>
+				<integer>60</integer>
+				<integer>90</integer>
+				<integer>120</integer>
+			</array>
+		</dict>
+		<dict>
+			<key>Title</key>
+			<string>Pitch</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<real>1.0</real>
+			<key>Key</key>
+			<string>ttsPitch</string>
+			<key>MaximumValue</key>
+			<real>1.25</real>
+			<key>MaximumValueImage</key>
+			<string>PitchHigh.png</string>
+			<key>MinimumValue</key>
+			<real>0.75</real>
+			<key>MinimumValueImage</key>
+			<string>PitchLow.png</string>
+			<key>Type</key>
+			<string>PSSliderSpecifier</string>
+		</dict>
+		<dict>
+			<key>FooterText</key>
+			<string>Required for books that contain text in several languages.</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>ttsMultilingual</string>
+			<key>Title</key>
+			<string>Multilingual Mode</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+	</array>
+	<key>StringsTable</key>
+	<string>Speech</string>
+</dict>
+</plist>

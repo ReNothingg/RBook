@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PreferenceSpecifiers</key>
+	<array>
+		<dict>
+			<key>FooterText</key>
+			<string>Keyboard arrows, Space and Bluetooth page turners also turn pages.</string>
+			<key>Title</key>
+			<string>All Modes</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>pageAnimation</string>
+			<key>Title</key>
+			<string>Page Turn Animation</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>keyboardPageTurning</string>
+			<key>Title</key>
+			<string>Keyboard &amp; Page Turners</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>Title</key>
+			<string>Horizontal Paging</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<string>lineWithPosition</string>
+			<key>Key</key>
+			<string>horizontalPageIndicator</string>
+			<key>Title</key>
+			<string>Page Indicator</string>
+			<key>Titles</key>
+			<array>
+				<string>Hidden</string>
+				<string>Line</string>
+				<string>Line with Position</string>
+				<string>Page Number</string>
+			</array>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Values</key>
+			<array>
+				<string>hidden</string>
+				<string>line</string>
+				<string>lineWithPosition</string>
+				<string>pageNumber</string>
+			</array>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<string>scheme1</string>
+			<key>Key</key>
+			<string>horizontalTapScheme</string>
+			<key>Title</key>
+			<string>Tap to Turn Pages</string>
+			<key>Titles</key>
+			<array>
+				<string>Scheme 1: Left · Menu · Right</string>
+				<string>Scheme 2: Top · Menu · Bottom</string>
+				<string>Scheme 3: Menu in Center Only</string>
+				<string>Off</string>
+			</array>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Values</key>
+			<array>
+				<string>scheme1</string>
+				<string>scheme2</string>
+				<string>scheme3</string>
+				<string>disabled</string>
+			</array>
+		</dict>
+		<dict>
+			<key>Title</key>
+			<string>Vertical Scrolling</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<string>hidden</string>
+			<key>Key</key>
+			<string>verticalPageIndicator</string>
+			<key>Title</key>
+			<string>Page Indicator</string>
+			<key>Titles</key>
+			<array>
+				<string>Hidden</string>
+				<string>Line</string>
+				<string>Line with Position</string>
+				<string>Page Number</string>
+			</array>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Values</key>
+			<array>
+				<string>hidden</string>
+				<string>line</string>
+				<string>lineWithPosition</string>
+				<string>pageNumber</string>
+			</array>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<string>disabled</string>
+			<key>Key</key>
+			<string>verticalTapScheme</string>
+			<key>Title</key>
+			<string>Tap to Turn Pages</string>
+			<key>Titles</key>
+			<array>
+				<string>Scheme 1: Left · Menu · Right</string>
+				<string>Scheme 2: Top · Menu · Bottom</string>
+				<string>Scheme 3: Menu in Center Only</string>
+				<string>Off</string>
+			</array>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Values</key>
+			<array>
+				<string>scheme1</string>
+				<string>scheme2</string>
+				<string>scheme3</string>
+				<string>disabled</string>
+			</array>
+		</dict>
+	</array>
+	<key>StringsTable</key>
+	<string>PageTurning</string>
+</dict>
+</plist>

@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PreferenceSpecifiers</key>
+	<array>
+		<dict>
+			<key>FooterText</key>
+			<string>Books placed in Files › On My iPad › RBook appear automatically. Add other folders (iCloud Drive, external drives) from the Folders section of the library.</string>
+			<key>Title</key>
+			<string>Library</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>scanAutoLaunch</string>
+			<key>Title</key>
+			<string>Scan for New Books Automatically</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<string>everywhere</string>
+			<key>Key</key>
+			<string>scanScope</string>
+			<key>Title</key>
+			<string>Scan Area</string>
+			<key>Titles</key>
+			<array>
+				<string>Everywhere</string>
+				<string>Downloads</string>
+				<string>Selected Folders</string>
+			</array>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Values</key>
+			<array>
+				<string>everywhere</string>
+				<string>downloads</string>
+				<string>selectedFolders</string>
+			</array>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<string>allow</string>
+			<key>Key</key>
+			<string>txtDetection</string>
+			<key>Title</key>
+			<string>TXT Files</string>
+			<key>Titles</key>
+			<array>
+				<string>Detect</string>
+				<string>Ignore Small Files</string>
+				<string>Don’t Detect</string>
+			</array>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Values</key>
+			<array>
+				<string>allow</string>
+				<string>ignoreSmall</string>
+				<string>disable</string>
+			</array>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<false/>
+			<key>Key</key>
+			<string>showHiddenFiles</string>
+			<key>Title</key>
+			<string>Show Hidden Files</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<false/>
+			<key>Key</key>
+			<string>openLastBookOnLaunch</string>
+			<key>Title</key>
+			<string>Open Last Book on Launch</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<string>system</string>
+			<key>Key</key>
+			<string>appearance</string>
+			<key>Title</key>
+			<string>Appearance</string>
+			<key>Titles</key>
+			<array>
+				<string>System</string>
+				<string>Light</string>
+				<string>Dark</string>
+			</array>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Values</key>
+			<array>
+				<string>system</string>
+				<string>light</string>
+				<string>dark</string>
+			</array>
+		</dict>
+		<dict>
+			<key>FooterText</key>
+			<string>Backups keep reading positions, bookmarks, notes, collections and settings, but not the book files. Manage backups from the + menu in the library.</string>
+			<key>Title</key>
+			<string>Backups</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>autoBackup</string>
+			<key>Title</key>
+			<string>Automatic Backup</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>Title</key>
+			<string>Reading</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>File</key>
+			<string>PageTurning</string>
+			<key>Icon</key>
+			<string>IconPageTurning.png</string>
+			<key>Title</key>
+			<string>Page Turning &amp; Indicator</string>
+			<key>Type</key>
+			<string>PSChildPaneSpecifier</string>
+		</dict>
+		<dict>
+			<key>File</key>
+			<string>Pencil</string>
+			<key>Icon</key>
+			<string>IconPencil.png</string>
+			<key>Title</key>
+			<string>Apple Pencil</string>
+			<key>Type</key>
+			<string>PSChildPaneSpecifier</string>
+		</dict>
+		<dict>
+			<key>File</key>
+			<string>Speech</string>
+			<key>Icon</key>
+			<string>IconSpeech.png</string>
+			<key>Title</key>
+			<string>Text to Speech</string>
+			<key>Type</key>
+			<string>PSChildPaneSpecifier</string>
+		</dict>
+		<dict>
+			<key>File</key>
+			<string>Lookup</string>
+			<key>Icon</key>
+			<string>IconLookup.png</string>
+			<key>Title</key>
+			<string>Translator, Dictionary, Web Search</string>
+			<key>Type</key>
+			<string>PSChildPaneSpecifier</string>
+		</dict>
+		<dict>
+			<key>FooterText</key>
+			<string>Full Screen Mode hides the status bar while reading. Brightness Gesture changes brightness by sliding along the left edge. Day/Night and Bookmark by Tap use the top-left and top-right corners of the page.</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>fullscreenMode</string>
+			<key>Title</key>
+			<string>Full Screen Mode</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<false/>
+			<key>Key</key>
+			<string>brightnessGesture</string>
+			<key>Title</key>
+			<string>Brightness Gesture</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>dayNightTap</string>
+			<key>Title</key>
+			<string>Day/Night by Tap</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>bookmarkTap</string>
+			<key>Title</key>
+			<string>Bookmark by Tap</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>FooterText</key>
+			<string>Multi-Window Mode opens each book in its own window. Switch between them with Stage Manager or the App Switcher. Keep Screen On keeps the screen awake 10 minutes longer than usual while reading.</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<false/>
+			<key>Key</key>
+			<string>multiDocumentMode</string>
+			<key>Title</key>
+			<string>Multi-Window Mode</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>keepScreenOn</string>
+			<key>Title</key>
+			<string>Keep Screen On</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>FooterText</key>
+			<string>Parental Control asks for Face ID or the iPad passcode to leave Kids Mode. Reading statistics are collected only on this iPad and are never sent anywhere.</string>
+			<key>Title</key>
+			<string>Privacy</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<false/>
+			<key>Key</key>
+			<string>parentalControlEnabled</string>
+			<key>Title</key>
+			<string>Parental Control</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>readingStatisticsEnabled</string>
+			<key>Title</key>
+			<string>Reading Statistics</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>Title</key>
+			<string>About</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<string>1.0</string>
+			<key>Key</key>
+			<string>appVersion</string>
+			<key>Title</key>
+			<string>Version</string>
+			<key>Type</key>
+			<string>PSTitleValueSpecifier</string>
+		</dict>
+	</array>
+	<key>StringsTable</key>
+	<string>Root</string>
+</dict>
+</plist>
